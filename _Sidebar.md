@@ -1,6 +1,6 @@
 # custom sidebar
 it looks like this
-schema commentary
+[codepage](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.md)
 
 1. [**Customization**](Customization)
     - [Adding Leaflet controls](Adding-Leaflet-control-customization-to-GeoBlacklight)
