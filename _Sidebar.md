@@ -2,10 +2,10 @@
 
 ### [GeoBlacklight Metadata Schema](GeoBlacklight-Metadata-Schema)
 * [The Schema](The-schema)
-* Format values
+* [Format values](Format-values)
 * Geometry Type values
 * Subjects
-* Type Values
+* [Type Values](Type-values)
 * External References
 * [Schema commentary](Schema-Commentary)
 ### Workflow Overview
