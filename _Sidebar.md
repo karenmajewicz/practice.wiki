@@ -1,7 +1,14 @@
 ##  [Metadata](Metadata)
 
-* [GeoBlacklight Metadata Schema](GeoBlacklight-Metadata-Schema)
+### [GeoBlacklight Metadata Schema](GeoBlacklight-Metadata-Schema)
+* The Schema
+* Format values
+* Geometry Type values
+* Subjects
+* Type Values
+* External References
 * [Schema commentary](Schema-Commentary)
+### Workflow Overview
 * [Writing metadata](Writing-metadata)
 * [Transforming metadata](Transforming-metadata)
 * Publishing metadata / Uploading to Solr
