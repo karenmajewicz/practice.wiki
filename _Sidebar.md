@@ -1,4 +1,4 @@
-#  Metadata
+##  Metadata
 
 * [GeoBlacklight Metadata Schema](GeoBlacklight-Metadata-Schema)
 * [Schema commentary](Schema-Commentary)
