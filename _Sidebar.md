@@ -27,7 +27,7 @@
 * [Subjects](Subjects)
 * [External References](External-references)
 * [Schema commentary](Schema-Commentary)
-### Workflow Overview
+### Metadata Workflows
 * [Writing metadata](Writing-metadata)
 * [Transforming metadata](Transforming-metadata)
 * Publishing metadata / Uploading to Solr
