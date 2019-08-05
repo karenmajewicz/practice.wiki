@@ -18,7 +18,7 @@
 
 ##  Metadata
 
-### GeoBlacklight Metadata
+#### GeoBlacklight Metadata
 * [What is GeoBlacklight Metadata?](GeoBlacklight-Metadata)
 * [Schema Profile](Schema-profile)
 * [Format values](Format-values)
@@ -27,7 +27,7 @@
 * [Subjects](Subjects)
 * [External References](External-references)
 * [Schema commentary](Schema-Commentary)
-### Metadata Workflows
+#### Metadata Workflows
 * [Writing metadata](Writing-metadata)
 * [Transforming metadata](Transforming-metadata)
 * Publishing metadata / Uploading to Solr
