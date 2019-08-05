@@ -1,9 +1,11 @@
 ![GeoBlacklight Logo](http://geoblacklight.org/images/geoblacklight-logo.png)
-
-1. [**Home**](Home)
-1. [**Installation**](Installation)
+## Basics
+* [About](About)
+* [Installation](Installation)
     - [Upgrading to 1.0](GeoBlacklight-1.0-Upgrade-Guide)
     - [Upgrading to 2.0](GeoBlacklight-2.0-Upgrade-Guide)
+* [Contributing](Contributing)
+* [Development](Development)
 ## Customization(Customization)
 * [Adding Leaflet controls](Adding-Leaflet-control-customization-to-GeoBlacklight)
 * [Configuring Leaflet for retina displays](Configuring-Leaflet-for-retina-displays)
@@ -12,10 +14,8 @@
 * [Switching the default basemap](https://github.com/geoblacklight/geoblacklight/wiki/Switching-default-basemap)
 * [Adding support for item images](https://github.com/geoblacklight/geoblacklight/wiki/Adding-support-for-item-images)
 * [Adding Mirador a IIIF manifest viewer](https://github.com/geoblacklight/geoblacklight/wiki/Adding-Mirador-a-IIIF-Manifest-Viewer)
-1. [**Support**](Support)
-    - [Adding GeoPackages](https://github.com/geoblacklight/geoblacklight/wiki/Accessing-Raster-and-Vector-Layers-in-GeoPackages)
-1. [**Contributing**](Contributing)
-1. [**Development**](Development)
+*[Adding GeoPackages](https://github.com/geoblacklight/geoblacklight/wiki/Accessing-Raster-and-Vector-Layers-in-GeoPackages)
+
 ##  Metadata
 
 ### [GeoBlacklight Metadata](GeoBlacklight-Metadata)
