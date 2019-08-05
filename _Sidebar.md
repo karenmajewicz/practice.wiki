@@ -5,8 +5,8 @@
 * [Format values](Format-values)
 * [Geometry Type values](Geometry-type-values)
 * [Type Values](Type-values)
-* Subjects
-* External References
+* [Subjects](Subjects)
+* [External References](External-references)
 * [Schema commentary](Schema-Commentary)
 ### Workflow Overview
 * [Writing metadata](Writing-metadata)
