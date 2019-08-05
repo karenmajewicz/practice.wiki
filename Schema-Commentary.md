@@ -1,3 +1,5 @@
+_this page needs links updated_
+
 ## Commentary and Suggestions for the GeoBlacklight 1.0 Metadata Schema
 
 This document elaborates on the application of fields in the
