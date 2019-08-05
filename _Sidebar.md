@@ -6,7 +6,7 @@
     - [Upgrading to 2.0](GeoBlacklight-2.0-Upgrade-Guide)
 * [Contributing](Contributing)
 * [Development](Development)
-## Customization(Customization)
+## Customization
 * [Adding Leaflet controls](Adding-Leaflet-control-customization-to-GeoBlacklight)
 * [Configuring Leaflet for retina displays](Configuring-Leaflet-for-retina-displays)
 * [Using the data relations widget](https://github.com/geoblacklight/geoblacklight/wiki/Using-data-relations-widget)
