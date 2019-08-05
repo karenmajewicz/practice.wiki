@@ -1,4 +1,4 @@
-##  [Metadata](Metadata)
+##  Metadata
 
 ### [GeoBlacklight Metadata](GeoBlacklight-Metadata)
 * [Schema Profile](Schema-profile)
