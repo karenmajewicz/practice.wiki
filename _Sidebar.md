@@ -1,6 +1,6 @@
 ##  [Metadata](Metadata)
 
-### [GeoBlacklight Metadata Schema](GeoBlacklight-Metadata-Schema)
+### [GeoBlacklight Metadata](GeoBlacklight-Metadata)
 * [Schema Profile](Schema-profile)
 * [Format values](Format-values)
 * [Geometry Type values](Geometry-type-values)
