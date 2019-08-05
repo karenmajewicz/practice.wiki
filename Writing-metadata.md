@@ -2,7 +2,7 @@ The first step is to author or collect original metadata for each layer. Dependi
 
 # Scenario 1: Geospatial resources without metadata or with very minimal metadata
 ## Option A: Create geospatial standards metadata
-Many repositories begin the workflow by creating metadata for their resources with a geospatial metadata standard. In the United States, this standard is likely either the Federal Geographic Data Committee’s Content Standard for Digital Geospatial Metadata (FGDC) or the International Organization for Standardization 191xx series (ISO).
+Many repositories begin the workflow by creating metadata for their resources with a geospatial metadata standard. In the United States, this standard is likely either the [Federal Geographic Data Committee’s Content Standard for Digital Geospatial Metadata (FGDC)](https://www.fgdc.gov/metadata/csdgm-standard) or the [International Organization for Standardization 191xx series (ISO)](https://www.fgdc.gov/metadata/iso-standards).
 
 The most commonly used tool for creating geospatial standards metadata is Esri’s ArcCatalog or ArcGIS Pro (versions 2.2 and above). These applications create metadata in a proprietary format, called the ArcGIS 1.0 Metadata format, and use built-in XSLs to transform and export this format to FGDC or ISO as XML files.
 
