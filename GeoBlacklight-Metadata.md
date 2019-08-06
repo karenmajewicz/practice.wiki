@@ -1,4 +1,3 @@
-## The GeoBlacklight Metadata Schema
 The GeoBlacklight Schema is a metadata schema for GIS resource discovery, and focuses solely on discovery use cases. Text search, faceted search and refinement, and spatial search and relevancy are among the primary features that the schema enables.
 
 ## Features
