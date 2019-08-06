@@ -28,6 +28,7 @@ This is an overview of the GeoBlacklight Metadata Schema, Version 1.0. For more 
 | [Geometry Type](#geometry-type)			| `layer_geom_type_s`||
 | [Layer ID](#layer-id)						| `layer_id_s`||
 | [Modified Date](#modified-date)			| `layer_modified_dt`|||
+| [Suppressed](#suppressed)			| `suppressed_b`|||
 
 
 ## Details
@@ -321,3 +322,5 @@ This is an overview of the GeoBlacklight Metadata Schema, Version 1.0. For more 
 | Controlled Vocabulary			| no|
 | Element Set					| GeoBlacklight|
 | Example						| "2015-01-01T12:00:00Z"|
+
+### Suppressed
