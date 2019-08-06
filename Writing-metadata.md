@@ -23,3 +23,8 @@ A large amount of publicly available geospatial data does not have ISO or FGDC. 
  
 ### Scanned Maps
 Scanned maps from library catalogs should have MARC catalog records, and Library IT should be able to supply the repository with metadata in the .MRC or MARC XML file format. 
+
+
+***
+
+Once the metadata is complete, it needs to be transformed into GeoBlacklight Schema JSONs. [See Transforming metadata.](Transforming-metadata)
