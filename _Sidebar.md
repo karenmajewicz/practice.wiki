@@ -20,7 +20,7 @@
 
 #### Metadata Application Profile
 * [What is GeoBlacklight Metadata?](GeoBlacklight-Metadata)
-* [Schema Profile](Schema-profile)
+* [All Elements](Schema-profile)
 * [Format values](Format-values)
 * [Geometry Type values](Geometry-type-values)
 * [Type Values](Type-values)
