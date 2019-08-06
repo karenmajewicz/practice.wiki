@@ -281,20 +281,23 @@ This is an overview of the GeoBlacklight Metadata Elements, Version 1.0. For mor
 | Controlled Vocabulary			| [References URIs](/schema/references.md)|
 | Element Set					| DCMI Metadata Terms|
 | Example						| "dct_references_s": "{\"http://schema.org/url\":\"http://purl.stanford.edu/bm662dm5913\",\"http://schema.org/downloadUrl\":\"http://stacks.stanford.edu/file/druid:bm662dm5913/data.zip\"}"|
-| Commentary | All of the external links for the resource are added to the dct_references_s field as a serialized JSON array of key/value pairs. For example:
+| Commentary | All of the external links for the resource are added to the `dct_references_s`
+field as a serialized JSON array of key/value pairs. For example:
 
+```
 <field name="dct_references_s">
   {
     "http://schema.org/url":"http://purl.stanford.edu/bb509gh7292",
     "http://schema.org/downloadUrl":"http://stacks.stanford.edu/file/druid:bb509gh7292/data.zip",
     "http://www.loc.gov/mods/v3":"http://purl.stanford.edu/bb509gh7292.mods",
-"http://www.isotc211.org/schemas/2005/gmd/":"http://opengeometadata.stanford.edu/metadata/edu.stanford.purl/druid:bb509gh7292/iso19139.xml",
-"http://www.w3.org/1999/xhtml":"http://opengeometadata.stanford.edu/metadata/edu.stanford.purl/druid:bb509gh7292/default.html",
-"http://www.opengis.net/def/serviceType/ogc/wfs":"https://geowebservices-restricted.stanford.edu/geoserver/wfs",
+    "http://www.isotc211.org/schemas/2005/gmd/":"http://opengeometadata.stanford.edu/metadata/edu.stanford.purl/druid:bb509gh7292/iso19139.xml",
+    "http://www.w3.org/1999/xhtml":"http://opengeometadata.stanford.edu/metadata/edu.stanford.purl/druid:bb509gh7292/default.html",
+    "http://www.opengis.net/def/serviceType/ogc/wfs":"https://geowebservices-restricted.stanford.edu/geoserver/wfs",
     "http://www.opengis.net/def/serviceType/ogc/wms":"https://geowebservices-restricted.stanford.edu/geoserver/wms"
   }
 </field>
-See the References controlled vocabulary for the URIs of the keys and their recommended uses.
+```
+See the [References controlled vocabulary](/schema/references.md) for the URIs of the keys and their recommended uses.|
 
 
 
@@ -309,6 +312,7 @@ See the References controlled vocabulary for the URIs of the keys and their reco
 | Controlled Vocabulary			| Recommended thesaurus is [GeoNames](https://www.geonames.org/)|
 | Element Set					| DCMI Metadata Terms|
 | Example						| "Philadelphia, Pennsylvania, United States"|
+| Commentary | It is recommended to have at least one place name for each layer that corresponds to the logical extent of the area of that layer. Adding additional place names that fall within the layer should be done only if they are topically relevant to the content of the data. If a long list of place names is desired in the metadata for search purposes, a customized hidden field is recommended.|
 
 ### Temporal Coverage
 | Label							| Temporal Coverage|
@@ -321,6 +325,7 @@ See the References controlled vocabulary for the URIs of the keys and their reco
 | Controlled Vocabulary			| no|
 | Element Set					| DCMI Metadata Terms|
 | Example						| "2007-2009"|
+| Commentary | The `dct_temporal_sm` field is multi-valued, so multiple strings can be used to indicate the time period the resource depicts, when the data was collected, and/or when the resources was created. Examples include: “1910?”, “1800-1805”, “before 2000”. If a single dataset spans multiple years, one can add each intervening year as a discrete value (e.g., 2007,2008,2009,2010). However, a common convention is to include only the first and last year (e.g., 2007,2010 for a dataset encompassing the span of time between 2007 and 2010).|
 
 ### Geometry Type
 | Label							| Geometry Type|
@@ -333,6 +338,7 @@ See the References controlled vocabulary for the URIs of the keys and their reco
 | Controlled Vocabulary			| [Geometry Type Controlled Vocabulary](/schema/geometry-type-values.md)|
 | Element Set					| GeoBlacklight|
 | Example						| "Polygon"|
+| Commentary | This field helps to differentiate between vector (Point, Line, Polygon), raster (Raster, Image), nonspatial formats (table), or a combination (Mixed). If processing metadata from a geospatial web server, this value may be programmatically determined. However, in many cases, it must be manually determined. The field is tied to icons for the resource, and provides the user with visual clues to the item. However, if the element is troublesome or unnecessary for a particular institution, it can be omitted. See the controlled vocabulary.|
 
 ### Layer ID
 | Label							| Layer ID|
@@ -345,6 +351,7 @@ See the References controlled vocabulary for the URIs of the keys and their reco
 | Controlled Vocabulary			| no|
 | Element Set					| GeoBlacklight|
 | Example						| "druid:vr593vj7147"|
+| Commentary | The Layer ID is used to point to specific layers within a geospatial web service. This field is not used for ArcGIS Rest Services.|
 
 ### Modified Date
 | Label							| Modified Date|
@@ -357,5 +364,17 @@ See the References controlled vocabulary for the URIs of the keys and their reco
 | Controlled Vocabulary			| no|
 | Element Set					| GeoBlacklight|
 | Example						| "2015-01-01T12:00:00Z"|
+| Commentary | This value should indicate when the metadata (not the resource itself) was last modified.|
 
 ### Suppressed
+| Label							| Suppressed|
+|:------------------------------|:---------------------------------------------------------|
+| uri							| `suppressed_b`|
+| Required						| no|
+| Type							| boolean|
+| Description					| If set to True, the record will not appear in search results. If is still accessible from the Data Relations widget and via direct URL.|
+| Entry Guidelines				| Values can be True or False|
+| Controlled Vocabulary			| yes|
+| Element Set					| GeoBlacklight|
+| Example						| "True"|
+| Commentary | This field is useful for multipart items with identical metadata, such as pages in an atlas or series.|
