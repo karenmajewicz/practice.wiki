@@ -30,6 +30,6 @@
 #### Metadata Workflows
 * [Writing metadata](Writing-metadata)
 * [Transforming metadata](Transforming-metadata)
-* Publishing metadata / Uploading to Solr
+* [Publishing metadata in Solr](Publishing-metadata-in-Solr)
 * Workflow examples
 * Metadata Tools and Resources
