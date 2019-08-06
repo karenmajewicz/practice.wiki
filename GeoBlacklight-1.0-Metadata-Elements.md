@@ -1,5 +1,5 @@
-## GeoBlacklight 1.0 Metadata Schema
-This is an overview of the GeoBlacklight Metadata Schema, Version 1.0. For more information on applications of these elements, visit the [Schema Commentary document](/schema/schema-commentary.md).
+## GeoBlacklight 1.0 Metadata Elements
+This is an overview of the GeoBlacklight Metadata Elements, Version 1.0. For more information on applications of these elements, visit the [Schema Commentary document](/schema/schema-commentary.md).
 ## Brief
 
 | Label 						| uri| Required?|
